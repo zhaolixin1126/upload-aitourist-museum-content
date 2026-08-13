@@ -1,0 +1,4 @@
+interface:
+  display_name: "小苏伴你游博物馆内容上传"
+  short_description: "清点本地素材并安全上传博物馆展厅、展品、图片、编号与讲解内容"
+  default_prompt: "Use $upload-aitourist-museum-content to inspect my museum folders, avoid duplicates, and upload verified content to the 小苏伴你游后台."
